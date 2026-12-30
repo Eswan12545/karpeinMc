@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10130f">
+  <meta name="description" content="KarpeinMC Minecraft ranks and server shop / متجر رتب سيرفر KarpeinMC">
+  <title>KarpeinMC — Minecraft Store / متجر ماينكرافت</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="KarpeinMC home / الصفحة الرئيسية">
+      <img class="brand-logo" src="assets/karpeinmc-logo.png" alt="KarpeinMC logo / شعار KarpeinMC">
+    </a>
+    <nav aria-label="Main navigation / القائمة الرئيسية">
+      <a href="#shop">Shop / المتجر</a>
+      <a href="#server">Server / السيرفر</a>
+      <a href="#help">Help / المساعدة</a>
+    </nav>
+    <button class="cart-button" id="cart-open" aria-label="Open cart / فتح السلة">Cart / السلة <span id="cart-count">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> YOUR NEXT ADVENTURE / مغامرتك القادمة</div>
+        <h1>Make your mark.<br><span class="green">Leave a legend.</span><br><span class="arabic">اصنع اسمك. كن أسطورة.</span></h1>
+        <p>Ranks and perks for the KarpeinMC community.<br>رتب ومزايا لمجتمع KarpeinMC.</p>
+        <a class="primary-button" href="#shop">Explore the shop / اكتشف المتجر <span>↘</span></a>
+      </div>
+      <div class="hero-art" id="hero-art"><img class="hero-logo" id="hero-logo" src="assets/karpeinmc-winter.gif" alt="Animated KarpeinMC logo / شعار KarpeinMC متحرك"></div>
+      <div class="hero-bottom"><span>JAVA + BEDROCK / جافا + بيدروك</span><span>PLAY FAIR. BUILD BIG. / العب بروح رياضية وابنِ عالماً كبيراً</span></div>
+    </section>
+
+    <section class="server-strip" id="server">
+      <div class="server-icon">⌂</div><div class="server-copy"><strong>KarpeinMC Network / شبكة KarpeinMC</strong><span id="server-status">Java and Bedrock details coming soon / تفاصيل جافا وبيدروك قريباً</span></div>
+      <div class="edition"><span class="status-dot"></span> JAVA</div><div class="edition"><span class="status-dot"></span> BEDROCK</div>
+      <button class="copy-ip" id="copy-ip" disabled>Address soon / العنوان قريباً</button>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading"><div><div class="eyebrow">THE KARPEINMC STORE / متجر KARPEINMC</div><h2>Choose your rank.<br><span class="arabic">اختر رتبتك.</span></h2></div><p>Support the server and unlock perks.<br>ادعم السيرفر وافتح مزايا جديدة.</p></div>
+      <div class="filter-row"><div class="filters" role="group" aria-label="Filter products / تصفية المنتجات"><button class="filter active" data-filter="all">All / الكل</button><button class="filter" data-filter="rank">Ranks / الرتب</button></div><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Find a rank / ابحث عن رتبة" aria-label="Search products / ابحث عن المنتجات"></label></div>
+      <div class="product-grid" id="products" aria-live="polite"></div>
+      <p class="store-note">Purchases are not enabled yet. Checkout will be connected after payment setup.<br>الشراء غير مفعّل حالياً. سنربط الدفع بعد استكمال الإعداد.</p>
+    </section>
+
+    <section class="promise-row" id="help"><div><span>01</span><h3>Made for the community / لمجتمعنا</h3><p>Your support helps keep KarpeinMC growing.<br>دعمك يساعد KarpeinMC على الاستمرار والتطور.</p></div><div><span>02</span><h3>Need a hand? / تحتاج مساعدة؟</h3><p>Open a support ticket in our Discord.<br>افتح تذكرة دعم في ديسكورد.</p><a href="#" class="discord-link" id="discord-link" aria-disabled="true">Discord link coming soon / رابط ديسكورد قريباً ↗</a></div></section>
+  </main>
+
+  <footer><a class="brand" href="#home"><img class="brand-logo footer-logo" src="assets/karpeinmc-logo.png" alt="KarpeinMC logo / شعار KarpeinMC"></a><span>Built for the block. / صُنع لعالم المكعبات.</span><span>© <span id="year"></span> KarpeinMC</span></footer>
+
+  <div class="drawer-backdrop" id="backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart / سلة المشتريات" aria-hidden="true">
+    <div class="drawer-head"><div><span class="eyebrow">YOUR PICKS / اختياراتك</span><h2>Cart / السلة</h2></div><button id="cart-close" class="close-button" aria-label="Close / إغلاق">×</button></div>
+    <div id="cart-items" class="cart-items"></div>
+    <div class="cart-footer"><div><span>Total / المجموع</span><strong id="cart-total">$0.00</strong></div><button class="primary-button checkout" id="checkout">Checkout / إتمام الطلب</button><small>Payment setup pending / إعداد الدفع قيد الانتظار</small></div>
+  </aside>
+</body>
+</html>

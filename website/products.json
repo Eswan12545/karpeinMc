@@ -1,0 +1,5 @@
+[
+  {"id":"vip","name":"VIP","rank":"01","price":2.99,"currency":"USD","tag":"A GREAT START / بداية رائعة","description":"A first step into the KarpeinMC ranks. / خطوتك الأولى في رتب KarpeinMC.","featured":false},
+  {"id":"donater","name":"Donater","rank":"02","price":5.00,"currency":"USD","tag":"COMMUNITY SUPPORT / دعم المجتمع","description":"Show your support and stand out. / أظهر دعمك وتميّز بين اللاعبين.","featured":true},
+  {"id":"legend","name":"Legend","rank":"03","price":10.00,"currency":"USD","tag":"THE LEGENDARY PICK / الاختيار الأسطوري","description":"The top KarpeinMC rank. / أعلى رتبة في KarpeinMC.","featured":false}
+]
